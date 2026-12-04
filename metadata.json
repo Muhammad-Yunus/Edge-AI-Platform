@@ -1,0 +1,6 @@
+{
+  "name": "Edge AI Platform",
+  "description": "Cloud-based Edge AI management console for organizations, device profiles, OTA deployments, remote control, environment secrets, real-time MQTT/HTTP telemetry, multimedia streaming, and GIS fleet tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
